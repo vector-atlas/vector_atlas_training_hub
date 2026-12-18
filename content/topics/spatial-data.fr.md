@@ -8,10 +8,24 @@ weight: 30
 
 {{< see-also page="/topics/map-intro-course" anchor="map-spatial-r" title="Données spatiales dans R (MAP)" level="beginner" en_only="true" >}}
 
+{{< resource title="Spatial data with `terra`" url="https://rspatial.org/spatial/index.html#" authors="Robert Hijmans et autres" level="intermediate" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Le package `terra` est l'outil moderne le plus puissant pour travailler avec des données raster dans R (il remplace le package `raster`, désormais obsolète), et peut aussi être utilisé avec des données vectorielles\*. Ce guide présente pas à pas le travail avec des données spatiales à l'aide de `terra`. Cette page n'est qu'une section de [rspatial.org](https://rspatial.org), qui propose un éventail plus large de ressources utiles aux débutants en science des données spatiales.
+
+Une alternative en français, *Les données raster avec `terra`*, est proposée juste en dessous.
+{{< /resource >}}
+
 {{< resource title="Les données raster avec `terra`" url="https://rgeocarto.github.io/09_package_terra.html" authors="Timothée Giraud et Hugues Pecout (CNRS)" level="intermediate" >}}
 Le package `terra` est l'outil moderne le plus puissant pour travailler avec des données raster dans R (il remplace le package `raster`, désormais obsolète), et peut aussi être utilisé avec des données vectorielles\*. Cette partie du manuel présente pas à pas le travail avec des données spatiales à l'aide de `terra` : import et export, affichage, découpage de la zone d'étude, algèbre spatiale et conversions. Pour une introduction plus large aux données spatiales dans R, ce chapitre s'inscrit dans le manuel complet [*Géomatique et cartographie avec R*](https://rgeocarto.github.io/), qui couvre aussi les données vectorielles, la cartographie thématique et l'acquisition de données, et sera utile aux débutants en science des données spatiales. Un projet RStudio contenant toutes les données des exercices est téléchargeable depuis la page d'accueil.
 
 *Lorsque nous écrivons vectoriel(le)s\* avec un astérisque, il s'agit des données vectorielles au sens [d'une forme de données spatiales : points, lignes, polygones](https://docs.qgis.org/latest/fr/docs/gentle_gis_introduction/vector_data.html), et non des vecteurs au sens de vecteurs de maladies, comme les moustiques.*
+{{< /resource >}}
+
+{{< resource title="Simple Features for R" url="https://r-spatial.github.io/sf/articles/sf1.html" authors="Edzer Pebesma" level="intermediate" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Le package `sf` (*Simple Features*) est un autre outil moderne et puissant pour travailler avec des données vectorielles\* dans R. Ce guide explique ce que sont les *simple features* et les principes de fonctionnement du package, puis [renvoie vers une série d'articles de plus en plus détaillés](https://r-spatial.github.io/sf/articles/) sur l'utilisation de `sf`, ainsi que vers le manuel de référence du package.
+
+Une alternative en français, *Les données vectorielles avec `sf`*, est proposée juste en dessous.
 {{< /resource >}}
 
 {{< resource title="Les données vectorielles avec `sf`" url="https://rgeocarto.github.io/01_package_sf.html" authors="Timothée Giraud et Hugues Pecout (CNRS)" level="intermediate" >}}

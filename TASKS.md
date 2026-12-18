@@ -63,6 +63,10 @@ each session. How the site works is in [AGENTS.md](AGENTS.md).
   - Topic title "Apprendre R" and section title "Thèmes".
   - `content/_index.fr.md`: "Ce dépôt" → "Ce site".
   - `content/topics/map-intro-course.fr.md`: "abordés plus bas" → "abordés dans les autres thèmes de ce site".
+  - French descriptions of the 12 restored English resources (marked `<!-- NEW -->`,
+    each ending "Une alternative en français … est proposée juste en dessous"):
+    `learning-r.fr.md` (6), `data-presentation.fr.md` (1), `spatial-data.fr.md` (2),
+    `code-management.fr.md` (2) — plus the resource-body text of the 🇬🇧 cards.
 - [ ] Footer says "This site is maintained by Gerry Ryan on behalf of the Vector Atlas"
       (kept from the original README). Keep, change, or drop?
 
@@ -83,6 +87,7 @@ each session. How the site works is in [AGENTS.md](AGENTS.md).
 | 2026-11-18 | Claude Code `PreToolUse` hook enforces the red line: blocks edits, commits, merges, discards and pushes on `main` and pushes to `main`; branch creation and `gh pr merge` show a permission prompt instead of being blocked | Repo owner asked for enforcement, not just notes. Branch creation is allowed when the operator agrees, so it prompts rather than blocks |
 | 2026-11-18 | Whole site bilingual; English at `/`, French at `/fr/`; toggle on every page links to the same page in the other language | Repo owner |
 | 2026-11-18 | French content taken unchanged from the original `README_fr.md`; only new or changed text is translated, and marked for review | Repo owner |
+| 2026-12-18 | French pages list the original English resource (🇬🇧, note hidden with `note="false"`) immediately followed by its French near-equivalent, which is a bonus rather than a replacement | Repo owner (issue: weave the original English resources back in). Supersedes "replace where an equivalent exists". QGIS left as is: the FR entry is the same docs translated |
 | 2026-11-18 | Each MAP tutorial listed once (MAP page) and linked from the spatial page with `see-also` | Removes duplicate entries |
 | 2026-11-18 | Clean and simple design; accents only in VA yellow `#ECBD40` and green `#0C8543`; custom templates in this repo (no external theme) | Repo owner; common blogdown themes lack good multilingual support or bring heavy toolchains |
 | 2026-11-18 | Resources written in Markdown with a `resource` shortcode | Collaborators are R users comfortable with Markdown; gives consistent cards |
@@ -94,6 +99,15 @@ each session. How the site works is in [AGENTS.md](AGENTS.md).
 | 2026-11-18 | CI runs `blogdown::build_site()` without knitting; any `.Rmd` is knitted locally and its `.md` committed | Standard blogdown practice; also `build_rmd = TRUE` errors when there are no `.Rmd` files (blogdown 1.24) |
 
 ## Change log
+
+- **2026-12-18** (Claude Code agent, branch `claude/fervent-thompson-okf4px`) — French
+  topic pages now keep the original English resources alongside the French
+  near-equivalents: 12 English cards added (Learning R ×6, Data presentation ×1,
+  Spatial data ×2, Code management ×2), each placed directly before its French
+  counterpart, flagged 🇬🇧 with the "English only" note hidden. New French descriptions
+  marked `<!-- NEW -->` (see French review). Not changed: QGIS (FR is a translation of
+  the same docs), resources already 🇬🇧. Clean Hugo 0.170.1 build, no warnings. AGENTS.md
+  rule "French and English lists are deliberately different" not yet updated.
 
 - **2026-11-18** (Claude Code agent, branch `tooling/protect-main`) — Added
   `.claude/settings.json` and `.claude/hooks/protect-main.sh`, a `PreToolUse` hook

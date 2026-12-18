@@ -8,14 +8,37 @@ Nous recommandons R pour l'analyse des données. Il est gratuit, très répandu,
 
 ## Ressources d'introduction à R
 
+{{< resource title="A Gentle Introduction to Tidy Statistics in R" url="https://posit.co/resources/videos/a-gentle-introduction-to-tidy-statistics-in-r/" authors="Thomas Mock" level="beginner" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Un excellent point de départ pour découvrir R. Vidéo d'une heure (en anglais) qui présente pourquoi et comment réaliser des analyses de données dans R, et comment l'ensemble s'articule (R, RStudio, packages). Il ne s'agit *pas* d'une introduction aux statistiques, mais d'une introduction à la manière de faire certaines choses dans R. Les diapositives sont disponibles sur une page GitHub liée (cherchez le PDF). Il existe aussi une [version blog de la vidéo](https://themockup.netlify.app/posts/2018-12-10-a-gentle-guide-to-tidy-statistics-in-r/) (un peu plus ancienne).
+
+*Nous recommandons vivement de régler la qualité de la vidéo au maximum afin de bien distinguer le code à l'écran (roue dentée en bas à droite du lecteur, puis qualité 1080p).*
+
+Une alternative en français, la vidéo *Premier contact avec R et RStudio*, est proposée juste en dessous.
+{{< /resource >}}
+
 {{< resource title="Premier contact avec R et RStudio (vidéo webin-R)" url="https://larmarange.github.io/webin-R/posts/2020-11-26-premier-contact-avec-r-rstudio/" authors="Joseph Larmarange" level="beginner" >}}
 Un excellent point de départ pour découvrir R. Cette vidéo en français, première séance de la série *webin-R*, présente avec partage d'écran pourquoi et comment réaliser des analyses de données dans R, et comment l'ensemble s'articule (R, RStudio, packages). Il ne s'agit *pas* d'une introduction aux statistiques, mais d'une introduction à la manière de faire certaines choses dans R. Les séances suivantes ([Les bases du langage R](https://larmarange.github.io/webin-R/posts/2020-12-03-les-bases-du-language-r/), puis la manipulation des données avec `dplyr` et les graphiques avec `ggplot2`) prolongent naturellement cette première vidéo. La liste complète des séances est disponible [sur le site webin-R](https://larmarange.github.io/webin-R/seances.html), et les vidéos sur la [chaîne YouTube webin-R](https://www.youtube.com/c/webinR).
 
 *Nous recommandons vivement de régler la qualité de la vidéo au maximum afin de bien distinguer le code à l'écran. Pour cela, cliquez sur la roue dentée des paramètres en bas à droite du lecteur et sélectionnez la qualité 1080p.*
 {{< /resource >}}
 
+{{< resource title="Getting Started with Data in R" url="https://moderndive.netlify.app/1-getting-started.html" authors="Chester Ismay et Albert Y. Kim" level="beginner" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Une introduction écrite, pas à pas, pour commencer à utiliser R. Elle accompagne l'installation de R et de RStudio et présente les premières notions. Cette page constitue la première partie d'un [ebook plus long, également gratuit](https://moderndive.netlify.app), qui accompagne ensuite les étapes suivantes de l'apprentissage de R : produire des graphiques et réaliser des analyses statistiques de base.
+
+Une alternative en français, *Prise en main de R*, est proposée juste en dessous.
+{{< /resource >}}
+
 {{< resource title="Prise en main de R" url="https://juba.github.io/tidyverse/02-prise_en_main.html" authors="Julien Barnier" level="beginner" >}}
 Une introduction écrite, pas à pas, pour commencer à utiliser R. Elle accompagne l'installation de R et de RStudio et présente les premières notions. Cette page constitue le premier chapitre pratique d'un [ebook plus complet, également gratuit](https://juba.github.io/tidyverse/) (*Introduction à R et au tidyverse*), qui accompagne ensuite les étapes suivantes de l'apprentissage de R : importer et manipuler des données, produire des graphiques et réaliser des analyses statistiques simples. Il est téléchargeable aux formats PDF et EPUB.
+{{< /resource >}}
+
+{{< resource title="RStudio Education" url="https://education.rstudio.com" level="all" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Une série de liens vers des ressources pédagogiques sélectionnées par RStudio, des sujets pour débutants aux sujets intermédiaires et avancés.
+
+Une alternative en français, *Rzine*, est proposée juste en dessous.
 {{< /resource >}}
 
 {{< resource title="Rzine — ressources R en français" url="https://rzine.fr/ressources" level="all" >}}
@@ -24,8 +47,22 @@ Un catalogue de ressources pédagogiques sur R, maintenu par le projet Rzine (CN
 
 ## Pour aller plus loin avec R
 
+{{< resource title="R for Data Science (2<sup>nd</sup> edition)" url="https://r4ds.hadley.nz" authors="Hadley Wickham" level="intermediate" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Cet ebook gratuit est un guide complet pour développer des compétences modernes d'analyse de données dans R. Il couvre un large éventail de méthodes pour traiter les données : les lire, les écrire, les transformer, les manipuler et les visualiser. Il n'enseigne pas la modélisation, mais présente les compétences de base nécessaires pour faire entrer et sortir les données des modèles. Il aborde aussi le `tidyverse`, un ensemble très répandu de packages R partageant un style de programmation cohérent, différent de R « de base », mais généralement considéré comme plus accessible.
+
+Une alternative en français, *guide-R*, est proposée juste en dessous.
+{{< /resource >}}
+
 {{< resource title="guide-R" url="https://larmarange.github.io/guide-R/" authors="Joseph Larmarange" level="intermediate" >}}
 Cet ebook gratuit est un guide complet pour développer des compétences modernes d'analyse de données dans R. Il couvre un large éventail de méthodes pour traiter les données : les importer et les exporter, les transformer, les manipuler et les visualiser. Contrairement à la référence anglophone dont il s'inspire en partie (*R for Data Science*), il aborde aussi la modélisation statistique (régressions, modèles de comptage, etc.). Il utilise largement le `tidyverse`, un ensemble très répandu de packages R partageant un style de programmation cohérent, différent de R « de base », mais généralement considéré comme plus accessible. Il est accompagné du package [guideR](https://larmarange.github.io/guideR/) sur le CRAN et des vidéos [webin-R](https://larmarange.github.io/webin-R/).
+{{< /resource >}}
+
+{{< resource title="R Programming" url="https://www.coursera.org/learn/r-programming" authors="Roger D. Peng" level="intermediate" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Un cours d'introduction à R de niveau débutant à intermédiaire, très suivi, gratuit sur Coursera (Johns Hopkins University). Il offre une base complète sur les fondamentaux de R « de base », mais représente un engagement en temps important et ne couvre pas plusieurs aspects modernes de la programmation en R comme le `tidyverse`.
+
+Une alternative en français, *Introduction à la programmation en R*, est proposée juste en dessous.
 {{< /resource >}}
 
 {{< resource title="Introduction à la programmation en R" url="https://cran.r-project.org/doc/contrib/Goulet_introduction_programmation_R.pdf" authors="Vincent Goulet" level="intermediate" >}}
@@ -34,6 +71,13 @@ Un manuel de référence en français, gratuit et sous licence libre, issu d'un 
 
 {{< resource title="Advanced R" url="https://adv-r.hadley.nz" authors="Hadley Wickham" level="advanced" en_only="true" >}}
 Ce livre s'adresse aux utilisateurs et utilisatrices de R prêts à atteindre et dépasser un niveau intermédiaire, grâce à une compréhension approfondie du fonctionnement du langage R, de la programmation fonctionnelle avancée, et au-delà.
+{{< /resource >}}
+
+{{< resource title="R Packages" url="https://r-pkgs.org" authors="Hadley Wickham et Jennifer Bryan" level="advanced" en_only="true" note="false" >}}
+<!-- NEW: French description of an English resource, for review -->
+Un guide pas à pas pour développer sereinement un package. Développer votre propre package pour gérer les outils que vous utilisez régulièrement est plus simple que vous ne le pensez !
+
+Une alternative en français, *Créer un package R par la pratique*, est proposée juste en dessous.
 {{< /resource >}}
 
 {{< resource title="Créer un package R par la pratique" url="https://linogaliana.gitlab.io/collaboratif/package.html" authors="Lino Galiana et contributeurs (Insee)" level="advanced" >}}
