@@ -15,7 +15,9 @@
     id       optional  Anchor id (default: from the title). Used by see-also links.
     en_only  optional  true on French pages for English-only resources: shows the
                        🇬🇧 badge and the "Ressource disponible en anglais uniquement" note
-    note     optional  false to show the 🇬🇧 badge without the note
+    note     optional  false to show the 🇬🇧 badge without the note; alt for the variant
+                       used when a French alternative is listed next to it (asks for
+                       comments on differing emphases rather than for a French equivalent)
 */ -}}
 {{- $title := .Get "title" }}
 {{- $url := .Get "url" }}
@@ -30,7 +32,9 @@
 {{- end }}
 
 {{- $enOnly := eq (printf "%v" (.Get "en_only")) "true" }}
-{{- $note := ne (printf "%v" (.Get "note")) "false" }}
+{{- $noteArg := printf "%v" (.Get "note") }}
+{{- $note := ne $noteArg "false" }}
+{{- $alt := eq $noteArg "alt" }}
 {{- $id := .Get "id" | default (anchorize (plainify $title)) }}
 
 {{- $u := urls.Parse $url }}
@@ -49,7 +53,7 @@
   {{- end }}
   <p class="resource-url"><a href="{{ $url }}" tabindex="-1" aria-hidden="true">{{ $display }}</a></p>
   {{- if and $enOnly $note }}
-  {{ partial "english-only-note.html" (dict "title" $title) }}
+  {{ partial "english-only-note.html" (dict "title" $title "alt" $alt) }}
   {{- end }}
   {{- with strings.TrimSpace .InnerDeindent }}
   <div class="resource-body">

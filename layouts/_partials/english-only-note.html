@@ -1,7 +1,14 @@
 {{- /*
-  "Ressource disponible en anglais uniquement" note for French pages, with a
-  mailto link whose subject names the resource. Context: dict "title" <title>.
+  Note for English-only resources on French pages, with a mailto link whose
+  subject names the resource. Context: dict "title" <title> and optionally
+  "alt" true.
+    default: "Ressource disponible en anglais uniquement" (asks for a French equivalent)
+    alt:     the English resource is paired with a French alternative; asks for
+             comments on differing emphases or advice instead
 */ -}}
-{{- $subject := printf "Ressource francophone : %s" (plainify .title) }}
+{{- $key := "english_only_note" }}
+{{- $prefix := "Ressource francophone" }}
+{{- if .alt }}{{ $key = "english_alt_note" }}{{ $prefix = "Commentaire sur les ressources" }}{{ end }}
+{{- $subject := printf "%s : %s" $prefix (plainify .title) }}
 {{- $mailto := printf "mailto:%s?subject=%s" site.Params.contactEmail (replace (urlquery $subject) "+" "%20") }}
-<div class="callout">{{ i18n "english_only_note" (dict "mailto" $mailto) | markdownify }}</div>
+<div class="callout">{{ i18n $key (dict "mailto" $mailto) | markdownify }}</div>

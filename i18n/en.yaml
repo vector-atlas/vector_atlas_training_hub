@@ -20,6 +20,7 @@ levels_note: Level badges are a rough guide to where each resource sits, not a s
 
 english_only_badge: English only
 english_only_note: ""   # only used on French pages
+english_alt_note: ""   # only used on French pages
 
 see_also_part_of: Part of
 

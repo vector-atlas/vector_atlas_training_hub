@@ -27,6 +27,11 @@ english_only_note: >-
   🇬🇧 **Ressource disponible en anglais uniquement** — nous n'avons pas identifié
   d'équivalent francophone. Vous en connaissez un que nous devrions référencer ?
   [Écrivez-nous]({{ .mailto }}).
+# Used where an English resource is paired with a French alternative:
+english_alt_note: >-   # NEW
+  🇬🇧 **Ressource en anglais.** Une alternative en français est proposée juste en dessous.
+  Les deux ressources n'ont pas forcément les mêmes accents ni les mêmes conseils : si
+  l'une ou l'autre vous semble intéressante sur un point précis, [dites-nous lequel]({{ .mailto }}).
 
 see_also_part_of: Fait partie de                        # NEW
 

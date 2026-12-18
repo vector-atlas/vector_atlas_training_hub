@@ -197,10 +197,14 @@ or pull anything from it.
   `name.fr.md` (French). If you add, remove or reorder a page or a resource, do the
   same in the other language. A missing counterpart breaks the language toggle for
   that page (it falls back to the other language's home page).
-- **French and English lists are deliberately different.** Where possible, the
-  French pages replace an English resource with a French-language equivalent. Where
-  no equivalent exists, the English resource is kept and flagged `en_only="true"`
-  (shown as 🇬🇧). Don't "sync" the two lists.
+- **French pages keep every English resource.** Each English resource appears on the
+  French page, flagged `en_only="true"` (shown as 🇬🇧). Where a French-language
+  near-equivalent exists, it is listed directly after the English one as an
+  alternative (its text starts "Alternative en français à la ressource …") and the
+  English card uses `note="alt"`, which asks readers for comments on differing
+  emphases instead of asking for a French equivalent. French-only alternatives are
+  a bonus, so the French list is longer than the English one. Don't remove English
+  resources from the French pages.
 - **Translation rule.** Existing French text is used as is. Only translate text
   that is new or that you have changed. Mark every agent-written or changed French
   string so a French speaker can review it:
@@ -269,7 +273,7 @@ With no description, close it on the same line: `{{< resource title="..." url=".
 | `level`   | no  | `beginner`, `intermediate`, `advanced` or `all` (anything else stops the build) |
 | `id`      | no  | Anchor id; defaults to the title. Set it if another page links here with `see-also`, and use the same id in both languages |
 | `en_only` | no  | French pages only: `"true"` adds the 🇬🇧 badge and the "Ressource disponible en anglais uniquement" note (with a pre-filled email link) |
-| `note`    | no  | `"false"` keeps the 🇬🇧 badge but hides the note (e.g. when one note covers a whole course) |
+| `note`    | no  | `"alt"` swaps in the note used when a French alternative sits next to the English card (asks for comments on emphases or advice); `"false"` keeps the 🇬🇧 badge but hides the note (e.g. when one note covers a whole course) |
 
 Then add the matching entry to the other language's page. The resource count and
 level range on the home-page cards are computed automatically.
